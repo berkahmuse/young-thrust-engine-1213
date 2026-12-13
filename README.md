@@ -13,7 +13,7 @@ pump.fun bonding curves. No real funds, no network.
 
 Feature analysis on the dev window showed the repeatable shape is not
 the launch slot and not a dip reclaim: it is a **young curve already
-thrusting hard** — up at least 30% over 160 slots while still
+thrusting hard** — up at least 27% over 160 slots while still
 220–1250 slots old, holding 8–85 SOL of real reserve, near its recent
 high — **provided distribution is contained**: sells under 34% of the
 last 300 slots' volume, at least eight distinct buyers, fresh net

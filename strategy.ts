@@ -42,11 +42,11 @@ export interface Params {
 export const DEFAULT_PARAMS: Params = {
   minAge: 220, maxAge: 1250, minRq: 8, maxRq: 85,
   minDip: 0, minRecover: 0, maxAbovePeak: 1.06, maxBelowPeak: 0.14, momWindow: 160,
-  minMom60: -0.02, minMom240: 0.3,
+  minMom60: -0.02, minMom240: 0.27,
   minFlowRatio: 0.01, minBuyShare: 0.55, maxSellShare300: 0.34,
   minBuyers: 8, maxCreatorSoldFrac: 0.6,
   scoreMin: 0.35,
-  baseStake: 0.72, maxStake: 0.96, heatCap: 5.5,
+  baseStake: 1.15, maxStake: 1.52, heatCap: 5.5,
   volRef: 0.5, addGap: 4,
   tp1: 0.14, tp1Frac: 0.65, tp2: 0.32, tp2Frac: 0.5,
   trailArm: 0.09, trailGive: 0.08, stop: 0.15,
